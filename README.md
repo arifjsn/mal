@@ -2,6 +2,16 @@
 
 MAL adalah aplikasi berbasis PHP Native dengan arsitektur MVC (Model-View-Controller) yang dirancang untuk mengelola data aktivasi laptop, lisensi Windows/Office, serta informasi teknis lainnya bagi klien secara efisien.
 
+## 📸 Preview
+
+| Halaman Login | Halaman Dashboard |
+|---|---|
+| ![Halaman Login](https://i.ibb.co.com/S4zjybtf/1-login.png) | ![Halaman Dashboard](https://i.ibb.co.com/93t6yCJp/2-dashboard.png) |
+
+| Manajemen Laptop & Share | Detail Laptop (Public/QR) |
+|---|---|
+| ![Manajemen Laptop](https://i.ibb.co.com/YBp4zP9p/3-laptop.png) | ![Detail Laptop](https://i.ibb.co.com/gLYXYVCX/4-halaman-detail-laptop-public.png) |
+
 ## 🚀 Fitur Utama
 
 - **Dashboard Informatif:** Statistik ringkas mengenai total laptop, klien, dan teknisi.
