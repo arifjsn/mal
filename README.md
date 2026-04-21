@@ -14,7 +14,6 @@ MAL adalah aplikasi berbasis PHP Native dengan arsitektur MVC (Model-View-Contro
   - Opsi download QR Code untuk dibagikan ke WhatsApp/Media sosial.
 - **Multi-Role:** Mendukung akun **Admin** (akses penuh) dan **User** (akses terbatas/view only).
 - **Environment Aware:** Deteksi otomatis konfigurasi antara server lokal (Ubuntu/Laragon) dan produksi (cPanel).
-- **Cetak Laporan:** Fitur cetak data laptop dalam format dokumen.
 
 ## 🛠️ Teknologi yang Digunakan
 
