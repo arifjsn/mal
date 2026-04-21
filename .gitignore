@@ -1,0 +1,7 @@
+config/database.php
+database/backups/
+node_modules/
+vendor/
+error_log
+*.log
+.htaccess
